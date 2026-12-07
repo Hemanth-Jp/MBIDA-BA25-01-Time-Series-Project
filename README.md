@@ -6,7 +6,7 @@
 **Time Series Forecasting System for Walmart Sales Prediction**
 
 **Authors:** 
-- Hemanth Jadiswami Prabhakaran (7026000)
+- Hemanth Jadiswami Prabhakaran [LEAD] (7026000)
 - Ayush Plawat (7026862)
 - Adil Ibraheem Koyava (7026792)
 
